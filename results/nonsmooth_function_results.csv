@@ -1,0 +1,2 @@
+problem,exact_value,plain_mc,halton_mc,simpson,plain_mc_abs_error,halton_mc_abs_error,simpson_abs_error
+quarter_circle_indicator,0.78539816,0.78705000,0.78630000,0.78572016,0.00165184,0.00090184,0.00032200

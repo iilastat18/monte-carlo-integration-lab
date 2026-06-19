@@ -1,0 +1,12 @@
+[
+  {
+    "problem": "quarter_circle_indicator",
+    "exact_value": "0.78539816",
+    "plain_mc": "0.78705000",
+    "halton_mc": "0.78630000",
+    "simpson": "0.78572016",
+    "plain_mc_abs_error": "0.00165184",
+    "halton_mc_abs_error": "0.00090184",
+    "simpson_abs_error": "0.00032200"
+  }
+]

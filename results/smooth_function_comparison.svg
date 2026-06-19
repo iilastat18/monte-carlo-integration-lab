@@ -1,0 +1,44 @@
+<svg width="1500" height="920" viewBox="0 0 1500 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1500" height="920" rx="28" fill="#0B1220"/>
+<text x="150" y="108" fill="#F5F7FB" font-size="40" font-weight="700" font-family="SF Pro Display, Helvetica, Arial, sans-serif">Smooth Function Error Comparison</text>
+<text x="150" y="146" fill="#91A4BD" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">On the smooth sine-product problem, quasi-Monte Carlo and Simpson's rule both outperform plain pseudo-random sampling.</text>
+<line x1="150" y1="780" x2="1350" y2="780" stroke="#32455E" stroke-width="2"/>
+<line x1="150" y1="200" x2="150" y2="780" stroke="#32455E" stroke-width="2"/>
+<rect x="960" y="84" width="18" height="18" rx="4" fill="#61D9FF"/>
+<text x="992" y="99" fill="#DDE8F4" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Plain MC</text>
+<rect x="960" y="112" width="18" height="18" rx="4" fill="#7CF0C5"/>
+<text x="992" y="127" fill="#DDE8F4" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Halton MC</text>
+<rect x="960" y="140" width="18" height="18" rx="4" fill="#FFC86E"/>
+<text x="992" y="155" fill="#DDE8F4" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Simpson</text>
+<line x1="150" y1="780.0" x2="1350" y2="780.0" stroke="#1B2B40" stroke-width="1"/>
+<text x="54" y="786.0" fill="#7890AA" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0000</text>
+<line x1="150" y1="635.0" x2="1350" y2="635.0" stroke="#1B2B40" stroke-width="1"/>
+<text x="54" y="641.0" fill="#7890AA" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0210</text>
+<line x1="150" y1="490.0" x2="1350" y2="490.0" stroke="#1B2B40" stroke-width="1"/>
+<text x="54" y="496.0" fill="#7890AA" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0420</text>
+<line x1="150" y1="345.0" x2="1350" y2="345.0" stroke="#1B2B40" stroke-width="1"/>
+<text x="54" y="351.0" fill="#7890AA" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0630</text>
+<line x1="150" y1="200.0" x2="1350" y2="200.0" stroke="#1B2B40" stroke-width="1"/>
+<text x="54" y="206.0" fill="#7890AA" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0841</text>
+<rect x="226.0" y="775.1" width="76.0" height="4.9" rx="12" fill="#61D9FF"/>
+<text x="220.0" y="765.1" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0007</text>
+<rect x="312.0" y="780.0" width="76.0" height="0.0" rx="12" fill="#7CF0C5"/>
+<text x="306.0" y="770.0" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0000</text>
+<rect x="398.0" y="780.0" width="76.0" height="0.0" rx="12" fill="#FFC86E"/>
+<text x="392.0" y="770.0" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0000</text>
+<text x="308.0" y="820" fill="#AABED6" font-size="15" font-family="SF Pro Text, Helvetica, Arial, sans-serif">1D</text>
+<rect x="626.0" y="572.9" width="76.0" height="207.1" rx="12" fill="#61D9FF"/>
+<text x="620.0" y="562.9" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0300</text>
+<rect x="712.0" y="779.5" width="76.0" height="0.5" rx="12" fill="#7CF0C5"/>
+<text x="706.0" y="769.5" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0001</text>
+<rect x="798.0" y="780.0" width="76.0" height="0.0" rx="12" fill="#FFC86E"/>
+<text x="792.0" y="770.0" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0000</text>
+<text x="708.0" y="820" fill="#AABED6" font-size="15" font-family="SF Pro Text, Helvetica, Arial, sans-serif">2D</text>
+<rect x="1026.0" y="275.7" width="76.0" height="504.3" rx="12" fill="#61D9FF"/>
+<text x="1020.0" y="265.7" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0731</text>
+<rect x="1112.0" y="764.2" width="76.0" height="15.8" rx="12" fill="#7CF0C5"/>
+<text x="1106.0" y="754.2" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0023</text>
+<rect x="1198.0" y="755.8" width="76.0" height="24.2" rx="12" fill="#FFC86E"/>
+<text x="1192.0" y="745.8" fill="#DDE8F4" font-size="14" font-family="SF Pro Text, Helvetica, Arial, sans-serif">0.0035</text>
+<text x="1108.0" y="820" fill="#AABED6" font-size="15" font-family="SF Pro Text, Helvetica, Arial, sans-serif">4D</text>
+</svg>

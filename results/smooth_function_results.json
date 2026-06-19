@@ -1,0 +1,32 @@
+[
+  {
+    "problem": "sine_product_dim_1",
+    "exact_value": "2.00000000",
+    "plain_mc": "2.00071524",
+    "halton_mc": "2.00000001",
+    "simpson": "2.00000000",
+    "plain_mc_abs_error": "0.00071524",
+    "halton_mc_abs_error": "0.00000001",
+    "simpson_abs_error": "0.00000000"
+  },
+  {
+    "problem": "sine_product_dim_2",
+    "exact_value": "4.00000000",
+    "plain_mc": "3.96998643",
+    "halton_mc": "4.00007766",
+    "simpson": "4.00000007",
+    "plain_mc_abs_error": "0.03001357",
+    "halton_mc_abs_error": "0.00007766",
+    "simpson_abs_error": "0.00000007"
+  },
+  {
+    "problem": "sine_product_dim_4",
+    "exact_value": "16.00000000",
+    "plain_mc": "15.92690328",
+    "halton_mc": "15.99771207",
+    "simpson": "16.00350484",
+    "plain_mc_abs_error": "0.07309672",
+    "halton_mc_abs_error": "0.00228793",
+    "simpson_abs_error": "0.00350484"
+  }
+]
