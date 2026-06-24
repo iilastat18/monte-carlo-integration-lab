@@ -1,51 +1,78 @@
 <svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="150" y1="60" x2="1460" y2="860" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#09111D"/>
-      <stop offset="1" stop-color="#101D30"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="220" y1="154" x2="1380" y2="760" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#101C2E" stop-opacity="0.97"/>
-      <stop offset="1" stop-color="#0C1625" stop-opacity="0.99"/>
-    </linearGradient>
-  </defs>
-  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
-  <circle cx="1330" cy="120" r="248" fill="#123454" fill-opacity="0.30"/>
-  <rect x="220" y="154" width="1160" height="548" rx="30" fill="url(#panel)" stroke="#27384D" stroke-width="1.5"/>
-  <rect x="262" y="200" width="215" height="34" rx="17" fill="#14273C"/>
-  <text x="292" y="223" fill="#8AD7FF" font-size="18" font-family="SF Pro Display, Helvetica, Arial, sans-serif" letter-spacing="2.4">PUBLIC METHODS PROJECT</text>
-  <text x="262" y="316" fill="#F4F7FB" font-size="68" font-weight="700" font-family="SF Pro Display, Helvetica, Arial, sans-serif">Monte Carlo Integration Lab</text>
-  <text x="262" y="368" fill="#AFC1D8" font-size="24" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Plain Monte Carlo, Halton quasi-Monte Carlo, and Simpson integration compared on smooth and non-smooth problems.</text>
-  <rect x="262" y="432" width="126" height="38" rx="19" fill="#132638"/>
-  <text x="294" y="457" fill="#DCEAF8" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Python</text>
-  <rect x="400" y="432" width="150" height="38" rx="19" fill="#132638"/>
-  <text x="430" y="457" fill="#DCEAF8" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Monte Carlo</text>
-  <rect x="562" y="432" width="132" height="38" rx="19" fill="#132638"/>
-  <text x="593" y="457" fill="#DCEAF8" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Halton</text>
-  <rect x="706" y="432" width="138" height="38" rx="19" fill="#132638"/>
-  <text x="738" y="457" fill="#DCEAF8" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Simpson</text>
-  <rect x="262" y="525" width="470" height="130" rx="24" fill="#0E1929" stroke="#24364A" stroke-width="1.2"/>
-  <text x="292" y="563" fill="#7D95B3" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Main Question</text>
-  <text x="292" y="603" fill="#F5F8FC" font-size="28" font-weight="600" font-family="SF Pro Display, Helvetica, Arial, sans-serif">Which method wins depends on smoothness and dimension</text>
-  <text x="292" y="636" fill="#96A9C0" font-size="17" font-family="SF Pro Text, Helvetica, Arial, sans-serif">The project is about method choice, not just implementation mechanics.</text>
-  <rect x="760" y="214" width="570" height="214" rx="24" fill="#0D1828" stroke="#243448" stroke-width="1.2"/>
-  <text x="792" y="252" fill="#7F96B2" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Smooth Benchmark</text>
-  <rect x="824" y="315" width="72" height="69" rx="14" fill="#61D9FF"/>
-  <rect x="932" y="286" width="72" height="98" rx="14" fill="#7CF0C5"/>
-  <rect x="1040" y="236" width="72" height="148" rx="14" fill="#FFC86E"/>
-  <rect x="1180" y="340" width="72" height="44" rx="14" fill="#61D9FF"/>
-  <rect x="1288" y="302" width="42" height="82" rx="14" fill="#7CF0C5"/>
-  <rect x="1234" y="256" width="42" height="128" rx="14" fill="#FFC86E"/>
-  <rect x="1104" y="364" width="64" height="20" rx="10" fill="#61D9FF"/>
-  <text x="792" y="418" fill="#96A9C0" font-size="16" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Smooth problems reward deterministic structure and low-discrepancy sampling.</text>
-  <rect x="760" y="454" width="270" height="204" rx="24" fill="#0D1828" stroke="#243448" stroke-width="1.2"/>
-  <text x="792" y="492" fill="#7F96B2" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Non-Smooth Benchmark</text>
-  <text x="792" y="537" fill="#F6F8FB" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Quarter-circle indicator</text>
-  <text x="792" y="574" fill="#FFFFFF" font-size="34" font-weight="700" font-family="SF Pro Display, Helvetica, Arial, sans-serif">π / 4 target</text>
-  <text x="792" y="618" fill="#F6F8FB" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Signal</text>
-  <text x="792" y="655" fill="#61D9FF" font-size="36" font-weight="700" font-family="SF Pro Display, Helvetica, Arial, sans-serif">MC stays robust</text>
-  <rect x="1060" y="454" width="270" height="204" rx="24" fill="#0D1828" stroke="#243448" stroke-width="1.2"/>
-  <text x="1092" y="492" fill="#7F96B2" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Method Set</text>
-  <text x="1092" y="537" fill="#F6F8FB" font-size="18" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Plain MC • Halton MC • Composite Simpson</text>
-  <text x="220" y="794" fill="#7B8CA4" font-size="20" font-family="SF Pro Text, Helvetica, Arial, sans-serif">Portfolio-ready numerical-methods demo • Approximation error, sequence design, and smoothness sensitivity</text>
+  <rect width="1600" height="900" rx="32" fill="#0E1117"/>
+  <rect x="48" y="48" width="1504" height="804" rx="28" fill="#161922" stroke="#808495" stroke-width="1.2"/>
+  <rect x="48" y="48" width="1504" height="14" rx="7" fill="#ABB6FF"/>
+  <circle cx="1388" cy="126" r="96" fill="#ABB6FF" fill-opacity="0.14"/>
+  <circle cx="1480" cy="786" r="140" fill="#6BDBCB" fill-opacity="0.14"/>
+  <circle cx="128" cy="786" r="110" fill="#ABB6FF" fill-opacity="0.10"/>
+
+  <text x="86" y="96" fill="#ABB6FF" font-size="18" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="2.8">PUBLIC METHODS COMPARISON</text>
+  <text x="86" y="210" fill="#FFFFFF" font-size="66" font-weight="800" font-family="Inter, Arial, sans-serif">Monte Carlo</text><text x="86" y="286" fill="#FFFFFF" font-size="66" font-weight="800" font-family="Inter, Arial, sans-serif">Integration Lab</text>
+  <text x="88" y="360" fill="#CFCFD0" font-size="28" font-family="Inter, Arial, sans-serif">A compact comparison of pseudo-random Monte Carlo, Halton</text><text x="88" y="394" fill="#CFCFD0" font-size="28" font-family="Inter, Arial, sans-serif">quasi-Monte Carlo, and composite Simpson integration</text><text x="88" y="428" fill="#CFCFD0" font-size="28" font-family="Inter, Arial, sans-serif">across smooth and non-smooth benchmark problems.</text>
+  
+    <g>
+      <rect x="86" y="124" width="100" height="34" rx="17" fill="#262730"/>
+      <text x="106" y="146" fill="#FFFFFF" font-size="18" font-family="Inter, Arial, sans-serif">Python</text>
+    </g>
+    
+    <g>
+      <rect x="198" y="124" width="150" height="34" rx="17" fill="#262730"/>
+      <text x="218" y="146" fill="#FFFFFF" font-size="18" font-family="Inter, Arial, sans-serif">Monte Carlo</text>
+    </g>
+    
+    <g>
+      <rect x="360" y="124" width="100" height="34" rx="17" fill="#262730"/>
+      <text x="380" y="146" fill="#FFFFFF" font-size="18" font-family="Inter, Arial, sans-serif">Halton</text>
+    </g>
+    
+    <g>
+      <rect x="472" y="124" width="110" height="34" rx="17" fill="#262730"/>
+      <text x="492" y="146" fill="#FFFFFF" font-size="18" font-family="Inter, Arial, sans-serif">Simpson</text>
+    </g>
+    
+
+  <rect x="872" y="136" width="616" height="304" rx="26" fill="#262730" stroke="#808495" stroke-width="1.1"/>
+  <text x="904" y="180" fill="#FFFFFF" font-size="24" font-weight="700" font-family="Inter, Arial, sans-serif">Smooth benchmark error profile</text>
+  <line x1="906" y1="390" x2="1456" y2="390" stroke="#808495" stroke-width="1"/>
+  <line x1="906" y1="338" x2="1456" y2="338" stroke="#808495" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="906" y1="286" x2="1456" y2="286" stroke="#808495" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="906" y1="234" x2="1456" y2="234" stroke="#808495" stroke-opacity="0.45" stroke-width="1"/>
+  <polyline points="928.0,380.0 1014.0,328.0 1098.0,294.0 1182.0,246.0 1266.0,290.0 1350.0,312.0" fill="none" stroke="#ABB6FF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="872" y="468" width="616" height="210" rx="26" fill="#262730" stroke="#808495" stroke-width="1.1"/>
+  <text x="904" y="512" fill="#FFFFFF" font-size="24" font-weight="700" font-family="Inter, Arial, sans-serif">Quarter-circle comparison</text>
+  
+            <text x="996" y="308" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">Plain MC</text>
+            <rect x="996" y="318" width="300" height="18" rx="9" fill="#262730"/>
+            <rect x="996" y="318" width="300.0" height="18" rx="9" fill="#6BDBCB"/>
+            
+            <text x="996" y="364" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">Halton</text>
+            <rect x="996" y="374" width="300" height="18" rx="9" fill="#262730"/>
+            <rect x="996" y="374" width="163.8" height="18" rx="9" fill="#6BDBCB"/>
+            
+            <text x="996" y="420" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">Simpson</text>
+            <rect x="996" y="430" width="300" height="18" rx="9" fill="#262730"/>
+            <rect x="996" y="430" width="58.5" height="18" rx="9" fill="#6BDBCB"/>
+            
+
+  
+    <g>
+      <rect x="86" y="694" width="246" height="132" rx="22" fill="#161922" stroke="#808495" stroke-width="1.1"/>
+      <text x="114" y="734" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">smooth dims</text>
+      <text x="114" y="788" fill="#ABB6FF" font-size="40" font-weight="700" font-family="Inter, Arial, sans-serif">1 / 2 / 4</text>
+    </g>
+    
+    <g>
+      <rect x="358" y="694" width="246" height="132" rx="22" fill="#161922" stroke="#808495" stroke-width="1.1"/>
+      <text x="386" y="734" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">non-smooth target</text>
+      <text x="386" y="788" fill="#ABB6FF" font-size="40" font-weight="700" font-family="Inter, Arial, sans-serif">π / 4</text>
+    </g>
+    
+    <g>
+      <rect x="630" y="694" width="246" height="132" rx="22" fill="#161922" stroke="#808495" stroke-width="1.1"/>
+      <text x="658" y="734" fill="#CFCFD0" font-size="18" font-family="Inter, Arial, sans-serif">main lesson</text>
+      <text x="658" y="788" fill="#ABB6FF" font-size="40" font-weight="700" font-family="Inter, Arial, sans-serif">method choice</text>
+    </g>
+    
+  <text x="86" y="864" fill="#808495" font-size="20" font-family="Inter, Arial, sans-serif">monte-carlo-integration-lab • public portfolio project with reproducible outputs and README-ready visuals</text>
 </svg>

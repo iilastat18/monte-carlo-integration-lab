@@ -66,12 +66,19 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 - `results/nonsmooth_function_results.json`
 - `results/smooth_function_comparison.svg`
 - `results/nonsmooth_function_comparison.svg`
+- `results/smooth_error_profile.svg`
+- `results/nonsmooth_error_profile.svg`
 
 ## Preview
 
-![Smooth function comparison](results/smooth_function_comparison.svg)
-
-![Non-smooth function comparison](results/nonsmooth_function_comparison.svg)
+<p align="center">
+  <img src="results/smooth_function_comparison.svg" width="49%" alt="Smooth function comparison" />
+  <img src="results/smooth_error_profile.svg" width="49%" alt="Smooth error profile" />
+</p>
+<p align="center">
+  <img src="results/nonsmooth_function_comparison.svg" width="49%" alt="Non-smooth function comparison" />
+  <img src="results/nonsmooth_error_profile.svg" width="49%" alt="Non-smooth error profile" />
+</p>
 
 ## Why This Project Is Useful
 
