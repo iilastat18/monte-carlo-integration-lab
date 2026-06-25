@@ -46,31 +46,31 @@ That contrast makes the point immediately visible: smoothness and dimension both
 
 The common task across the repo is to approximate an integral of the form
 
-$$
+```math
 I = \int_D f(x)\,dx.
-$$
+```
 
 For plain Monte Carlo, the estimator is
 
-$$
+```math
 \hat I_N^{\text{MC}} = |D| \cdot \frac{1}{N}\sum_{n=1}^N f(U_n),
-$$
+```
 
-where \(U_n\) are pseudo-random samples on the domain.
+where $U_n$ are pseudo-random samples on the domain.
 
 For the low-discrepancy version, the project replaces pseudo-random points with Halton points:
 
-$$
+```math
 \hat I_N^{\text{Halton}} = |D| \cdot \frac{1}{N}\sum_{n=1}^N f(H_n).
-$$
+```
 
 For the deterministic quadrature side, the repo uses composite Simpson-style rules, which can be written generically as
 
-$$
+```math
 \hat I^{\text{Simpson}} = \sum_j w_j f(x_j),
-$$
+```
 
-with structured nodes \(x_j\) and weights \(w_j\) on the grid.
+with structured nodes $x_j$ and weights $w_j$ on the grid.
 
 ## What It Shows
 
