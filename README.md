@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Monte Carlo Integration Lab</h1>
   <p><strong>A public-facing numerical-methods project comparing pseudo-random Monte Carlo, Halton quasi-Monte Carlo, and composite Simpson integration across smooth and non-smooth problems.</strong></p>
-  <p>Built as an independent portfolio project inspired by integration coursework, but rewritten around method comparison, error analysis, and public-facing visualization.</p>
+  <p>Built as a compact portfolio project focused on method comparison, error analysis, and visual presentation.</p>
 </div>
 
 <p align="center">
@@ -110,6 +110,5 @@ monte-carlo-integration-lab/
 
 ## Notes
 
-- This is an independent public rebuild, not a classroom repository mirror.
 - The code intentionally keeps the abstractions small so the numerical comparison stays easy to read.
 - The point is not to crown a universal winner, but to make the trade-offs concrete.
